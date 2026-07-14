@@ -1,0 +1,1 @@
+const name= window.prompt('entr=er your name')
